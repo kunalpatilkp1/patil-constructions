@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+  background:#0B0B0B;
+  color:white;
+  font-family: ui-sans-serif, system-ui;
+}
+
+@layer components {
+
+  .section{
+    @apply max-w-7xl mx-auto px-6 py-24;
+  }
+
+}
