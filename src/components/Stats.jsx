@@ -7,11 +7,11 @@ const Stats = () => {
 
   return (
     <div className="border-y border-white/10">
-      <div className="section grid md:grid-cols-3 text-center gap-12">
+      <div className="section grid grid-cols-1 md:grid-cols-3 text-center gap-10 md:gap-12">
         {items.map((s,i)=>(
           <div key={i}>
-            <div className="text-4xl text-gold font-semibold">{s.value}</div>
-            <div className="text-gray-400 mt-2">{s.label}</div>
+            <div className="text-3xl md:text-4xl text-gold font-semibold">{s.value}</div>
+            <div className="text-gray-400 mt-2 text-sm md:text-base">{s.label}</div>
           </div>
         ))}
       </div>
